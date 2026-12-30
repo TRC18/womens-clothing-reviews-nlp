@@ -1,4 +1,4 @@
-# Women's Clothing Reviews | NLP Capstone
+# Women's Clothing Reviews | Natural Language Processing (NLP)
 
 Part 1 explores customer reviews for a women's clothing e-commerce platform. The notebook covers data validation, rating distributions, lexical sentiment, frequent terms, and sentiment by product and customer groups.
 
