@@ -1,4 +1,4 @@
-# Women's Clothing Reviews | NLP Capstone
+# Women's Clothing Reviews | NLP 
 
 Part 1 explores customer reviews for a women's clothing e-commerce platform. The notebook covers data validation, rating distributions, lexical sentiment, frequent terms, and sentiment by product and customer groups.
 
@@ -11,10 +11,9 @@ Part 1 explores customer reviews for a women's clothing e-commerce platform. The
 ## Run locally
 
 1. Use Python 3.11 or later and install dependencies with `python -m pip install -r requirements.txt`.
-2. Obtain the authorized `Womens Clothing Reviews Data.xlsx` workbook. Place it next to the notebook or set the `REVIEW_DATA_PATH` environment variable to its path.
+2. Obtain the `Womens Clothing Reviews Data.xlsx` workbook. Place it next to the notebook or set the `REVIEW_DATA_PATH` environment variable to its path.
 3. Open `part1_exploration.ipynb` in Jupyter and run all cells.
 
-The source workbook and course brief are excluded because the supplied brief restricts redistribution. Review text is not included in the notebook outputs.
 
 ## Project roadmap
 
