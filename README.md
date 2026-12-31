@@ -1,4 +1,4 @@
-# Women's Clothing Reviews | Natural Language Processing (NLP)
+# Women's Clothing Reviews | NLP Capstone
 
 Part 1 explores customer reviews for a women's clothing e-commerce platform. The notebook covers data validation, rating distributions, lexical sentiment, frequent terms, and sentiment by product and customer groups.
 
@@ -19,9 +19,11 @@ The source workbook and course brief are excluded because the supplied brief res
 ## Project roadmap
 
 - [x] Part 1 · Data preparation, exploratory analysis and sentiment
-- [ ] Part 2 · Recommendation and rating prediction
-- [ ] Part 3 · Topic discovery and interpretation
+- [x] Part 2 · Recommendation and rating prediction
+- [x] Part 3 · Topic discovery and interpretation
 
 ## Notes
 
-Sentiment labels use heuristic TextBlob polarity thresholds. Group averages are descriptive and can reflect differences in product mix and review selection.
+Part 2 uses class-weighted logistic regression with a random review holdout. Scores may not generalize to unseen products. Part 3 uses a reproducible sample for topic modeling and clustering. Sentiment labels use heuristic TextBlob polarity thresholds. Group averages are descriptive and can reflect differences in product mix and review selection.
+
+The source workbook and course brief are excluded because the supplied brief restricts redistribution. Review text is not included in notebook outputs.
